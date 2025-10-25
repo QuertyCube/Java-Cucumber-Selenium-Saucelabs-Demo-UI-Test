@@ -56,6 +56,10 @@ This project is an automated test suite for a Saucelabs DemoApp - a shopping app
 
 ## Result Test
 
+https://github.com/user-attachments/assets/66197829-c08e-4811-b88b-4bbb527a4ce4
+
+
+
 ## Project Structure
 
 - `src/main/java/pages/` - Page Object classes
